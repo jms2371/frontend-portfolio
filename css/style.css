@@ -240,11 +240,10 @@ footer {
 }
 
 .main-article-img {
-    aspect-ratio: 374 / 191;
     width: 100%;
+    height: auto;
     display: block;
     border-radius: 4px;
-
 }
 
 .main-article-content p {
