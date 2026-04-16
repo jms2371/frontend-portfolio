@@ -15,11 +15,11 @@ function renderPosts() {
         const postHtmlString = poststoDisplay.map(post => `
         <article class="post-card">
             <a href="${post.link}" target="_blank" rel="noopener noreferrer">
-                <img class="post-image" src="${post.image}">
+                <img class="post-image" src="${post.image}" alt="${post.title}">
                 <div class="post-text">
                     <p class="post-date">${post.date}</p>
                     <h3>${post.title}</h3>
-                    <p class="post-description">${post.description} alt="${post.title}"</p>
+                    <p class="post-description">${post.description}</p>
                 </div>
             </a>
         </article>
