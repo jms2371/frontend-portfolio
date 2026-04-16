@@ -358,7 +358,7 @@ button:focus-visible {
 
 @media (min-width: 768px) {
     
-    p {
+    p, .post-text {
         font-size: 1.1rem;
     }
 
