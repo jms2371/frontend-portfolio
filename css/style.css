@@ -417,7 +417,7 @@ button:focus-visible {
     }
 
     .mini-header {
-        font-size: 1.2rem;
+        font-size: 1.3rem;
     }
 
     /* ABOUT PAGE */
@@ -497,12 +497,4 @@ button:focus-visible {
 	•	change layout (THIS is the big one)
 	•	grid columns
 	•	nav layout improvements
- */
-
- /* What real devs do
-
-They:
-	1.	build mobile
-	2.	stretch the screen
-	3.	when it looks bad → add a breakpoint
  */
