@@ -357,6 +357,11 @@ button:focus-visible {
 /* MEDIA QUERIES */
 
 @media (min-width: 768px) {
+    
+    p {
+        font-size: 1.25rem;
+    }
+
     /* GRID */
     .project-links {
         display: grid;
