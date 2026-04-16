@@ -240,7 +240,7 @@ footer {
 }
 
 .main-article-img {
-    aspect-ratio: 374 / 191;
+    width: 100%;
     display: block;
     border-radius: 4px;
 
