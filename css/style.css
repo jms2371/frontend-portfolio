@@ -1,0 +1,508 @@
+/* BASE */
+
+html, 
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Source Sans 3', sans-serif;
+}
+
+main {
+    padding-top: 0.5em;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* SHARED: HEADER / NAV */
+
+.icon {
+    width: 24px;
+    height: 24px;
+}
+
+.page-title {
+    color: #0E0E0E;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1em 1.5em;
+}
+
+.logo-wrap {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    font-family: 'Roboto', sans-serif;
+}
+
+.nav-links {
+    font-size: .75rem;
+    font-weight: 600;
+    list-style: none;
+    display: flex;
+    text-transform: uppercase;
+    align-items: center;
+    gap: 1.5em; 
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #090909;
+}
+
+
+/* SHARED: POST CARDS / RECENT POSTS */
+
+.project-links {
+    margin-bottom: 1.6875em;
+}
+
+.post-card {
+    padding: 2em 1.55em 1.25em 1.55em;
+     transition: background-color 0.2s ease;
+}
+
+.post-card:hover,
+.post-card:focus-within {
+    background-color: #f7f7f7;
+}
+
+
+.post-image {
+    width: 100%;
+    aspect-ratio: 374 / 232;
+    object-fit: cover;
+    display: block;
+    border-radius: 4px;
+    margin-bottom: 0.95em;
+}
+
+.post-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5625em;
+}
+
+.post-text > * {
+    margin: 0;
+}
+
+.post-date {
+    color: #000000;
+    text-transform: uppercase;
+    font-size: 0.885625rem;
+}
+
+.post-text h3 {
+    color: #141414;
+    font-size: 1.5rem;
+}
+
+.post-text p {
+    font-size: 1rem;
+    line-height: 1.25;
+}
+
+.post-description {
+    color: #505050;
+    line-height: 1.6;
+}
+
+
+/* HOMEPAGE ONLY: HERO */
+
+.hero-post {
+    min-height: 320px;
+    background-image: url("../images/hero-bg.jpg");
+    background-size: cover;
+    background-position: 40% center;
+    background-repeat: no-repeat;
+    color: white;
+    padding: 1.25em;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    color: #FFFFFF;
+    padding-left: 1.25em;
+}
+
+.main-date {
+    font-size: .75rem;
+    margin-bottom: 0;
+    text-transform: uppercase; 
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 0.3em;
+    line-height: 1.1;
+}
+
+.hero-description {
+    max-width: 45ch;
+    line-height: 1.5;
+    margin-top: 0;
+}
+
+.hero-post::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.25);
+}
+
+.hero-post > * {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* HOMEPAGE ONLY: TOGGLE BUTTON */
+
+.toggle-space {
+    text-align: center;
+    margin-bottom: 2.6875em;
+}
+
+.toggle-btn {
+    background: none; 
+    border: none; 
+    color: inherit; 
+    cursor: pointer; 
+    padding: 0; 
+    text-decoration: underline; 
+    font: inherit; 
+    display: inline;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+
+/* SHARED: FOOTER */
+
+footer {
+    background-color: #202020;
+    padding-top: 2.9375em;
+    padding-bottom: 2.9375em;
+}
+
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-title {
+    color: #ECECEC;
+    margin: 0;
+}
+
+.footer-date {
+    color: #D7D7D7;
+    margin: 0;
+}
+
+
+/* MAIN PAGE: ARTICLE CONTENT AND ABOUT ME / NAV */
+
+.main-article-content {
+    padding: .75em 1.25em 3.125em 1.25em;
+}
+
+.main-article-date {
+    margin-top:0;
+    text-transform: uppercase;
+}
+
+.main-article-img {
+    aspect-ratio: 374 / 191;
+    width: 100%;
+    display: block;
+    border-radius: 4px;
+
+}
+
+.main-article-content p {
+    color: #151515;
+    line-height: 1.6;
+}
+
+.mini-header {
+    font-weight: bold;
+    margin-top: 1.8em;
+    margin-bottom: 0.6em;
+
+}
+
+.recent-posts-title {
+    text-align: center;
+    font-size: 1.25rem;
+
+}
+
+
+/* ABOUT ME */
+
+.profile-pic {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1em;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  border: 3px solid #f2f2f2;
+
+}
+
+.about-main-text {
+    margin-top: 1.5em;
+}
+
+.about-page-content {
+    padding: 0.75em 1.25em 3.125em 1.25em;
+}
+
+/* HOVER  AND FOCUS STATES */
+
+.nav-links a {
+    color: #090909;
+    transition: opacity 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+    opacity: 0.65;
+}
+
+.logo-wrap {
+    transition: opacity 0.2s ease;
+}
+
+.logo-wrap:hover,
+.logo-wrap:focus-visible {
+    opacity: 0.8;
+}
+
+.hero-post {
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.hero-post:hover,
+.hero-post:focus-visible {
+    transform: scale(1.01);
+    opacity: 0.95;
+}
+
+.toggle-btn {
+    transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+.toggle-btn:hover,
+.toggle-btn:focus-visible {
+    opacity: 0.75;
+}
+
+.post-image {
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.post-image:hover,
+.post-image:focus-visible {
+    transform: scale(1.01);
+    opacity: 0.92;
+    
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid #000;
+    outline-offset: 3px;
+}
+
+
+
+
+
+
+
+
+/* will reuse some of this for the about me page. check again */
+
+
+/* MEDIA QUERIES */
+
+@media (min-width: 768px) {
+    /* GRID */
+    .project-links {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5em;
+    }
+
+    .post-text {
+        max-width: 40ch;
+    }
+
+    /* NAV */
+    .page-title {
+        font-size: 1rem;
+    }
+
+    .nav-links {
+        font-size: 0.85rem;
+    }
+
+    nav {
+        padding: 1.5em 2em;
+        max-width: 1050px;
+        margin: 0 auto;
+    }
+
+    /* BACKGROUND COLORS (desktop) */
+    body {
+        background-color: #FAFAFA;
+    }
+
+    header {
+        background-color: #FFFFFF;
+    }
+
+    /* MAIN ARTICLE PAGE */
+    .main-article-content {
+        max-width: 1050px;
+        margin: 0 auto;
+        padding: 0.75em 2rem 3.125em;
+        box-sizing: border-box;
+    }
+
+    .main-article-date,
+    .main-article-content h1,
+    .main-article-content .main-article-description,
+    .main-article-content .mini-header,
+    .main-article-content p {
+        max-width: 700px;
+        margin-left: 4rem;
+        margin-right: 0;
+    }
+
+    .main-article-img {
+        width: 100%;
+        display: block;
+        border-radius: 4px;
+    }
+
+    .mini-header {
+        font-size: 1.2rem;
+    }
+
+    /* ABOUT PAGE */
+    .about-page-content {
+        max-width: 1050px;
+        margin: 0 auto;
+        padding: 0.75em 2rem 3.125em;
+        box-sizing: border-box;
+    }
+
+    .about-intro {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .profile-pic {
+        width: 180px;
+        height: 180px;
+        margin-bottom: 0;
+        flex-shrink: 0;
+    }
+
+    .about-intro-text {
+        margin-top: 0;
+        max-width: 760px;
+    }
+
+    .about-me-header {
+        font-size: 2.5rem;
+        line-height: 1.1;
+        margin-bottom: 0.35em;
+    }
+
+    .about-page-content .main-article-description {
+        max-width: 760px;
+        margin: 0;
+        line-height: 1.5;
+    }
+
+    .about-main-text {
+        max-width: 860px;
+        margin-top: 2rem;
+        margin-left: 4rem;
+    }
+
+    /* RECENT POSTS */
+    .recent-posts-section {
+        max-width: 1050px;
+        margin: 0 auto;
+        padding-left: 2rem;
+        padding-right: 2rem;
+        box-sizing: border-box;
+    }
+
+    /* HOMEPAGE TYPE */
+    .index-header {
+        font-size: 2.5rem;
+    }
+
+    .main-date {
+        font-size: 0.85rem;
+        margin-bottom: 2px;
+    }
+}
+
+  
+
+
+/* Increase header size. see other projects for reference */
+
+/* 480px (small tablets / large phones)
+	•	slightly increase spacing
+	•	maybe adjust font sizes
+
+768px (tablet → desktop shift)
+	•	change layout (THIS is the big one)
+	•	grid columns
+	•	nav layout improvements
+ */
+
+ /* What real devs do
+
+They:
+	1.	build mobile
+	2.	stretch the screen
+	3.	when it looks bad → add a breakpoint
+ */

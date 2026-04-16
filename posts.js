@@ -1,0 +1,44 @@
+export const posts = [
+    {
+        image: "./images/colorschemegenerator.jpg",
+        date: "March 31, 2026",
+        title: "Color Scheme Generator",
+        description: "A color palette tool built with JavaScript and the Color API. Select a base color and generate cohesive schemes across different modes.",
+        link: "https://colorschemegeneratormockup.netlify.app/"
+    },
+    {
+        image: "./images/orderingapp.jpg",
+        date: "March 22, 2026",
+        title: `Ordering App — "Tony's Diner"`,
+        description: "A mobile-first food ordering interface with a dynamic menu, add/remove item functionality, and a simple checkout flow. Handles state updates across user interactions and responsive layout.",
+        link: "https://orderappmockup.netlify.app/"
+    },
+    {
+        image: "./images/boredbot.jpg",
+        date: "March 17, 2026",
+        title: `Activity Generator — "BoredBot"`,
+        description: "A lightweight app that fetches random activity suggestions from the Bored API. Built around async data handling and conditional rendering based on user input.",
+        link: "https://activityrecommender.netlify.app/"
+    },
+    {
+        image: "./images/twimba.jpg",
+        date: "March 16, 2026",
+        title: `Twitter Mockup — "Twimba"`,
+        description: "An interactive Twitter-style feed where users can post, like, and reply to tweets. Built around a central data state with UI re-rendering via JavaScript and data attributes.",
+        link: "https://twimbatest.netlify.app/"
+    },
+    {
+        image: "./images/landingpage.jpg",
+        date: "March 15, 2026",
+        title: `Landing Page Mockup — "Tokyo Tours"`,
+        description: "A responsive landing page for a fictional Tokyo tour service. Uses a mobile-first approach, focusing on layout structure, spacing, and visual hierarchy.",
+        link: "https://tokyotoursmockup.netlify.app/"
+    },
+    {
+        image: "./images/oldagram.jpg",
+        date: "March 10, 2026",
+        title: `Instagram Mockup — "Oldstagram"`,
+        description: "A static Instagram-style feed rendering posts from a structured data source. Explores layout consistency, component repetition, and UI composition.",
+        link: "https://instagenerator2.netlify.app/"
+    }
+];
