@@ -244,9 +244,7 @@ footer {
     display: block;
     border-radius: 4px;
     margin-top: 1.5em;
-    max-width: 700px;
-    margin-left: 4rem;
-
+    max-width: 850px;
 }
 
 .main-article-content p {
@@ -407,20 +405,18 @@ button:focus-visible {
         box-sizing: border-box;
     }
 
-    .main-article-date,
-    .main-article-content h1,
-    .main-article-content .main-article-description,
-    .main-article-content .mini-header,
-    .main-article-content p {
-        max-width: 700px;
-        margin-left: 4rem;
-        margin-right: 0;
+    .article-text-column {
+    max-width: 700px;
+    margin: 0 auto;
     }
 
-    .main-article-img {
-        width: 100%;
-        display: block;
-        border-radius: 4px;
+   .main-article-img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    display: block;
+    margin: 1.5em auto 2.5em;
+    border-radius: 4px;
     }
 
     .mini-header {
