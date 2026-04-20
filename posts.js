@@ -1,9 +1,16 @@
 export const posts = [
 
     {
+        image: "./images/endgame.jpg",
+        date: "April 20, 2026",
+        title: `Hangman Game — "Assembly: Endgame"`,
+        description: "A hangman-style word game themed around programming languages vs. Assembly. Built with React, using state management, derived game logic, conditional rendering, and interactive UI feedback.",
+        link: "https://assemblyendgameapp.netlify.app/"
+    },
+    {
         image: "./images/tenzies.jpg",
         date: "April 10, 2026",
-        title: "Tenzies",
+        title: `Dice Game — "Tenzies"`,
        description: "A dice game where players roll until all values match, holding selected dice between turns. Built with React, using state management, conditional rendering, and interactive UI feedback.",
         link: "https://tenziesappproject.netlify.app/"
     },
