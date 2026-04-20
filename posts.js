@@ -1,4 +1,12 @@
 export const posts = [
+
+    {
+        image: "./images/tenzies.jpg",
+        date: "April 10, 2026",
+        title: "Tenzies",
+       description: "A dice game where players roll until all values match, holding selected dice between turns. Built with React, using state management, conditional rendering, and interactive UI feedback.",
+        link: "https://tenziesappproject.netlify.app/"
+    },
     {
         image: "./images/colorschemegenerator.jpg",
         date: "March 31, 2026",
