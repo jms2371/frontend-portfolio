@@ -4,15 +4,22 @@ export const posts = [
         image: "./images/endgame.jpg",
         date: "April 20, 2026",
         title: `Hangman Game — "Assembly: Endgame"`,
-        description: "A hangman-style word game themed around programming languages vs. Assembly. Built with React, using state management, derived game logic, conditional rendering, and interactive UI feedback.",
+        description: "A hangman-style word game themed around programming languages vs. Assembly. Built with React, focusing on derived game state, win/lose conditions, and dynamic UI updates based on user guesses.",
         link: "https://assemblyendgameapp.netlify.app/"
     },
     {
         image: "./images/tenzies.jpg",
         date: "April 10, 2026",
         title: `Dice Game — "Tenzies"`,
-        description: "A dice game where players roll until all values match, holding selected dice between turns. Built with React, using state management, conditional rendering, and interactive UI feedback.",
+        description: "A dice game where players roll until all values match, holding selected dice between turns. Built with React, focusing on state updates, randomization, and interactive UI control.",
         link: "https://tenziesappproject.netlify.app/"
+    },
+    {
+        image: "./images/moviewatchlist.jpg",
+        date: "April 3, 2026",
+        title: `Movie Watchlist`,
+        description: "A movie search and watchlist app powered by the OMDb API. Fetches and displays film data based on user input, with localStorage used to persist a watchlist across sessions.",
+        link: "https://https://findyourfilmapp.netlify.app/.netlify.app/"
     },
     {
         image: "./images/colorschemegenerator.jpg",
