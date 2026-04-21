@@ -19,7 +19,7 @@ export const posts = [
         date: "April 3, 2026",
         title: `Movie Watchlist`,
         description: "A movie search and watchlist app powered by the OMDb API. Fetches and displays film data based on user input, with localStorage used to persist a watchlist across sessions.",
-        link: "https://https://findyourfilmapp.netlify.app/.netlify.app/"
+        link: "https://findyourfilmapp.netlify.app/"
     },
     {
         image: "./images/colorschemegenerator.jpg",
