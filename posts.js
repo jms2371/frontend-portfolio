@@ -1,6 +1,13 @@
 export const posts = [
 
     {
+        image: "./images/quizzical.jpg",
+        date: "April 24, 2026",
+        title: `Trivia App — "Quizzical"`,
+        description: "A React trivia app that fetches questions from the Open Trivia Database API. Handles async data loading, answer selection, score calculation, error states, and conditional UI changes across each stage of the quiz.",
+        link: "https://quizappquizzical.netlify.app/"
+    },
+    {
         image: "./images/endgame.jpg",
         date: "April 20, 2026",
         title: `Hangman Game — "Assembly: Endgame"`,
