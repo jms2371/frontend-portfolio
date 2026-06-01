@@ -86,6 +86,7 @@ header {
 
 .post-image {
     width: 100%;
+    height: auto;
     aspect-ratio: 374 / 232;
     object-fit: cover;
     display: block;
