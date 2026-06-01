@@ -71,11 +71,6 @@ header {
 
 .project-links {
     margin-bottom: 1.6875em;
-    visibility: hidden;
-}
-
-.project-links.is-loaded {
-    visibility: visible;
 }
 
 .post-card {
@@ -90,6 +85,7 @@ header {
 
 
 .post-image-wrap {
+
     aspect-ratio: 374 / 232;
     overflow: hidden;
     border-radius: 4px;
@@ -99,6 +95,7 @@ header {
 }
 
 .post-image {
+
     width: 100%;
     height: 100%;
     object-fit: cover;
