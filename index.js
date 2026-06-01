@@ -16,7 +16,12 @@ function renderPosts() {
         <article class="post-card">
             <a href="${post.link}" target="_blank" rel="noopener noreferrer">
                 <div class="post-image-wrap">
-                <img class="post-image" src="${post.image}" alt="${post.title}">
+                <img 
+                class="post-image" 
+                src="${post.image}" 
+                alt="${post.title}"
+                width="374"
+                height="232">
                 </div>
                 <div class="post-text">
                     <p class="post-date">${post.date}</p>
