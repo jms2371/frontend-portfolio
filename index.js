@@ -15,7 +15,9 @@ function renderPosts() {
         const postHtmlString = poststoDisplay.map(post => `
         <article class="post-card">
             <a href="${post.link}" target="_blank" rel="noopener noreferrer">
+                <div class="post-image-wrap">
                 <img class="post-image" src="${post.image}" alt="${post.title}">
+                </div>
                 <div class="post-text">
                     <p class="post-date">${post.date}</p>
                     <h3>${post.title}</h3>
