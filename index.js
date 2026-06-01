@@ -35,7 +35,6 @@ function renderPosts() {
 
     
     container.innerHTML = postHtmlString
-    container.classList.add("is-loaded")
    
 }
 
