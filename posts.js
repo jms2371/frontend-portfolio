@@ -1,6 +1,13 @@
 export const posts = [
 
     {
+        image: "./images/vanlife.jpg",
+        date: "May 20, 2026",
+        title: `Van Rental App — "VanLife"`,
+        description: "A React van rental platform featuring dynamic listings, individual van pages, host dashboards, authentication, protected routes, and nested navigation. Built with React Router and Firebase, focusing on client-side routing, data loading, URL parameters, and multi-page application architecture.",
+        link: "https://vanliferentalservice.netlify.app/"
+    },
+    {
         image: "./images/quizzical.jpg",
         date: "April 24, 2026",
         title: `Trivia App — "Quizzical"`,
