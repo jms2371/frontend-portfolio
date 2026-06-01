@@ -21,7 +21,8 @@ function renderPosts() {
                 src="${post.image}" 
                 alt="${post.title}"
                 width="374"
-                height="232">
+                height="232"
+                decoding="sync">
                 </div>
                 <div class="post-text">
                     <p class="post-date">${post.date}</p>
