@@ -71,6 +71,11 @@ header {
 
 .project-links {
     margin-bottom: 1.6875em;
+    visibility: hidden;
+}
+
+.project-links.is-loaded {
+    visibility: visible;
 }
 
 .post-card {
@@ -377,12 +382,6 @@ button:focus-visible {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 1.5em;
-        visibility: hidden;
-    }
-
-    .project-links.is-loaded {
-    visibility: visible;
-
     }
 
     .post-text {
