@@ -85,30 +85,20 @@ header {
 
 
 .post-image-wrap {
-
-    width: 100%;
-
     aspect-ratio: 374 / 232;
-
     overflow: hidden;
-
     border-radius: 4px;
-
     margin-bottom: 0.95em;
+    background-color: #eee;
 
 }
 
 .post-image {
-
     width: 100%;
-
     height: 100%;
-
-    max-width: none;
-
     object-fit: cover;
-
     display: block;
+    margin-bottom: 0;
 
 }
 
