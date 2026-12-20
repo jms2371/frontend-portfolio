@@ -1,71 +1,61 @@
-<html>
-    <head>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>My Learning Journal</title>
-        <link rel="stylesheet" href="css/style.css">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
-    </head>
-    <body>
-        <header>
-            <nav class="nav">
-                <a href="index.html" class="logo-wrap">
-                <img src="./images/my-journal-icon.png" alt="A black chat bubble with a smile" class="icon">
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Development | My Learning Journal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+</head>
+<body data-page="article">
+    <header>
+        <nav class="nav" aria-label="Primary navigation" data-i18n-aria-label="primaryNavigation">
+            <a href="index.html" class="logo-wrap">
+                <img src="./images/my-journal-icon.png" alt="A black chat bubble with a smile" class="icon" data-i18n-alt="logoAlt">
                 <span class="page-title">My Learning Journal</span>
-                </a>
-
-                <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Me</a></li>
-                </ul>
-            </nav>
-        </header>
-        <main>
-           <article class="main-article-content">
-             <div class="article-text-column">
-            <!-- Check the below two for class consistency/ overlap with index page. -->
-             <p class="main-article-date">March 31, 2026</p>
-            <h1 class="main-article-header">My journey in Frontend Development</h1>
-             <p class="main-article-description">I’ve spent the past few months working through HTML, CSS, JavaScript, and React, 
-                    and I’m now focusing on building small projects to turn that knowledge into something practical.</p>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="home">Home</a></li>
+                <li><a href="about.html" data-i18n="aboutMe">About Me</a></li>
+                <li class="language-switch" role="group" aria-label="Language selection" data-i18n-aria-label="languageSelector">
+                    <button type="button" class="language-option" data-language="en" aria-pressed="true" lang="en">EN</button>
+                    <span class="language-separator" aria-hidden="true">/</span>
+                    <button type="button" class="language-option" data-language="ja" aria-pressed="false" lang="ja">日本語</button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <article class="main-article-content">
+            <div class="article-text-column">
+                <h1 class="main-article-header" data-i18n="journeyTitle">My journey in Frontend Development</h1>
+                <p class="main-article-description" data-i18n="articleIntroduction">This portfolio brings together projects I've built while studying frontend development, applying what I've learned about HTML, CSS, JavaScript and React to practical applications.</p>
             </div>
-
-            <img class="main-article-img" src="./images/main-image.jpg" alt="Laptop displaying code in a dimly lit room">
-
-             <div class="article-text-column">
-            <p class="mini-header">How I stay committed to learning</p>
-
-            <p>I tend to learn in bursts. I’ll dive into something, get stuck, take it apart, then slowly rebuild it. 
-                Lately that’s meant repeating the same patterns until they start to feel familiar.</p>
-            <p>Instead of relying on examples, I’ve been trying to rebuild features from memory. 
-                It’s messy, but that’s usually when things start to stick.</p>    
-
-             <p class="mini-header">How I got started</p>
-             <p>I was first exposed to HTML and CSS in college alongside a few other programming classes. 
-                I always liked the web development courses, but I didn’t expect to come back to it later.</p>
-            <p>When I did, it felt familiar at first, but building things from scratch turned it into something completely different.</p>    
+            <img class="main-article-img" src="./images/main-image.jpg" alt="Laptop displaying code in a dimly lit room" data-i18n-alt="articleImageAlt">
+            <div class="article-text-column">
+                <h2 class="mini-header" data-i18n="committedHeading">Background in programming</h2>
+                <p data-i18n="committedParagraph1">My introduction to programming came through university coursework in computer science, where I studied web development and Python and gained some exposure to PHP.</p>
+                <p data-i18n="committedParagraph2">I later returned to web development through independent study, focusing primarily on JavaScript and React.</p>
+                <h2 class="mini-header" data-i18n="startedHeading">Building applications</h2>
+                <p data-i18n="startedParagraph1">My projects range from responsive websites and interactive interfaces to applications incorporating external APIs, state management, client-side routing and authentication.</p>
+                <p data-i18n="startedParagraph2">I'm interested in how application functionality, information structure and interface design influence the way people interact with software.</p>
             </div>
-           </article>
-            <section class="recent-posts-section">
-                 <h2 class="recent-posts-title">Recent posts</h2>
-
-             <div class="project-links" id="project-links">
-        <!-- JS fills this -->
-             </div>
-            </section>
-
-         
+        </article>
+        <section class="recent-posts-section">
+            <h2 class="recent-posts-title" data-i18n="recentProjects">Projects</h2>
+            <p class="project-language-note" data-i18n="projectLanguageNote">Project demos are currently available in English only.</p>
+            <div class="project-links" id="project-links"><!-- JS fills this --></div>
+        </section>
     </main>
     <footer>
-         <div class="footer-container">
-             <p class="footer-title">My Learning Journal</p>
-             <p class="footer-date">Copyright ©2026</p>
+        <div class="footer-container">
+            <p class="footer-title">My Learning Journal</p>
+            <p class="footer-date">Copyright ©2026</p>
         </div>
     </footer>
     <script src="index.js" type="module"></script>
-    </body>
+</body>
 </html>
-
-
-

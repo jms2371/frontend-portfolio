@@ -1,53 +1,54 @@
-<html>
-    <head>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>My Learning Journal</title>
-        <link rel="stylesheet" href="css/style.css">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
-    </head>
-    <body>
-        <header>
-            <nav class="nav">
-                <a href="index.html" class="logo-wrap">
-                <img src="./images/my-journal-icon.png" alt="A black chat bubble with a smile" class="icon">
-                <span class="page-title">My Learning Journal</span>
-                </a>
 
-                <ul class="nav-links">
-                <li><a href="/index.html">Home</a></li>
-                <li><a href="/about.html">About Me</a></li>
-                </ul>
-            </nav>
-        </header>
-        <main>
-           <a href="main-article.html">
-            <section class = "hero-post">
-               <div class="hero-text">
-                <p class="main-date">March 31, 2026</p>
-                <h1 class="index-header">My journey in Frontend Development</h1>
-                <p class="hero-description">I’ve spent the past few months working through HTML, CSS, and JavaScript, 
-                    and I’m now focusing on building small projects to turn that knowledge into something practical.</p>
-                </div> 
-                </section>
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | My Learning Journal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+</head>
+<body data-page="home">
+    <header>
+        <nav class="nav" aria-label="Primary navigation" data-i18n-aria-label="primaryNavigation">
+            <a href="index.html" class="logo-wrap">
+                <img src="./images/my-journal-icon.png" alt="A black chat bubble with a smile" class="icon" data-i18n-alt="logoAlt">
+                <span class="page-title">My Learning Journal</span>
             </a>
-            <section class = "project-links" id="project-links">
-                    <!-- Loaded with JS -->
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="home">Home</a></li>
+                <li><a href="about.html" data-i18n="aboutMe">About Me</a></li>
+                <li class="language-switch" role="group" aria-label="Language selection" data-i18n-aria-label="languageSelector">
+                    <button type="button" class="language-option" data-language="en" aria-pressed="true" lang="en">EN</button>
+                    <span class="language-separator" aria-hidden="true">/</span>
+                    <button type="button" class="language-option" data-language="ja" aria-pressed="false" lang="ja">日本語</button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <a href="main-article.html">
+            <section class="hero-post">
+                <div class="hero-text">
+                    <h1 class="index-header" data-i18n="journeyTitle">My journey in Frontend Development</h1>
+                    <p class="hero-description" data-i18n="heroDescription">This portfolio brings together projects I've built while studying frontend development, applying what I've learned about HTML, CSS, JavaScript and React to practical applications.</p>
+                </div>
             </section>
-             <div class = "toggle-space">
-                <button class = "toggle-btn" id="toggle-btn">View More</button>
-            </div>
-         
+        </a>
+        <p class="project-language-note" data-i18n="projectLanguageNote">Project demos are currently available in English only.</p>
+        <section class="project-links" id="project-links" aria-label="Projects" data-i18n-aria-label="projects"><!-- Loaded with JS --></section>
+        <div class="toggle-space">
+            <button class="toggle-btn" id="toggle-btn" type="button" aria-expanded="false">View More</button>
+        </div>
     </main>
     <footer>
-         <div class="footer-container">
-             <p class="footer-title">My Learning Journal</p>
-             <p class="footer-date">Copyright ©2026</p>
+        <div class="footer-container">
+            <p class="footer-title">My Learning Journal</p>
+            <p class="footer-date">Copyright ©2026</p>
         </div>
     </footer>
     <script src="index.js" type="module"></script>
-    </body>
+</body>
 </html>
-
-

@@ -1,70 +1,64 @@
-<html>
-    <head>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>My Learning Journal</title>
-        <link rel="stylesheet" href="css/style.css">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
-    </head>
-    <body>
-        <header>
-            <nav class="nav">
-                <a href="index.html" class="logo-wrap">
-                <img src="./images/my-journal-icon.png" alt="A black chat bubble with a smile" class="icon">
-                <span class="page-title">My Learning Journal</span>
-                </a>
 
-                <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Me</a></li>
-                </ul>
-            </nav>
-        </header>
-        <main>
-           <article class="about-page-content">
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | My Learning Journal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+</head>
+<body data-page="about">
+    <header>
+        <nav class="nav" aria-label="Primary navigation" data-i18n-aria-label="primaryNavigation">
+            <a href="index.html" class="logo-wrap">
+                <img src="./images/my-journal-icon.png" alt="A black chat bubble with a smile" class="icon" data-i18n-alt="logoAlt">
+                <span class="page-title">My Learning Journal</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="home">Home</a></li>
+                <li><a href="about.html" data-i18n="aboutMe">About Me</a></li>
+                <li class="language-switch" role="group" aria-label="Language selection" data-i18n-aria-label="languageSelector">
+                    <button type="button" class="language-option" data-language="en" aria-pressed="true" lang="en">EN</button>
+                    <span class="language-separator" aria-hidden="true">/</span>
+                    <button type="button" class="language-option" data-language="ja" aria-pressed="false" lang="ja">日本語</button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <article class="about-page-content">
             <div class="about-intro">
-                <img class="profile-pic" src="images/squareprofile.jpg" alt="Portrait photo of Jake">
-                <!-- Check the below two for class consistency/ overlap with index page. -->
-                 <div class = "about-intro-text">
-                <h1 class="about-me-header">Hi, I’m Jake. I document my learning here.</h1>
-                <p class="main-article-description">I’ve spent the past few months working through HTML, CSS, JavaScript, and React, 
-                        and I’m now focusing on building small projects to turn that knowledge into something practical.</p>
+                <img class="profile-pic" src="images/squareprofile.jpg" alt="Portrait photo of Jake Socolow" data-i18n-alt="profileAlt">
+                <div class="about-intro-text">
+                    <h1 class="about-me-header">Jake Socolow</h1>
+                    <p class="about-subtitle" data-i18n="aboutSubtitle">Bilingual professional · Frontend development</p>
+                    <p class="main-article-description" data-i18n="aboutIntroduction">I'm based in Tokyo, with a professional background in education, international program coordination, interpreting, and digital content localization. I'm currently developing my skills in frontend development through hands-on projects and continued study.</p>
                 </div>
             </div>
-            <div class = "about-main-text">
-            <p class="mini-header">How I stay committed to learning</p>
-
-            <p>I tend to learn in bursts. I’ll dive into something, get stuck, take it apart, then slowly rebuild it. 
-                Lately that’s meant repeating the same patterns until they start to feel familiar.</p>
-            <p>Instead of relying on examples, I’ve been trying to rebuild features from memory. 
-                It’s messy, but that’s usually when things start to stick.</p>    
-
-             <p class="mini-header">How I got started</p>
-             <p>I was first exposed to HTML and CSS in college alongside a few other programming classes. 
-                I always liked the web development courses, but I didn’t expect to come back to it later.</p>
-            <p>When I did, it felt familiar at first, but building things from scratch turned it into something completely different.</p>    
-           </div>     
-           </article>
-            <section class="recent-posts-section">
-                 <h2 class="recent-posts-title">Recent posts</h2>
-
-             <div class="project-links" id="project-links">
-        <!-- JS fills this -->
-             </div>
-            </section>
-
-         
+            <div class="about-main-text">
+                <h2 class="mini-header" data-i18n="developmentApproach">My approach to development</h2>
+                <p data-i18n="developmentApproachParagraph1">I enjoy figuring out how things work and building tools that make information easier to navigate. I'm particularly interested in how the structure and design of an interface affect the way people use it.</p>
+                <p data-i18n="developmentApproachParagraph2">I apply what I learn through independent projects.</p>
+                <h2 class="mini-header" data-i18n="professionalBackground">My professional background</h2>
+                <p data-i18n="professionalBackgroundParagraph1">Since beginning my career in Japan, I've worked with international students, provided interpreting and translation services, and worked on the English-language localization of Japanese digital publications.</p>
+                <p data-i18n="professionalBackgroundParagraph2">Working between English and Japanese has been a consistent part of my professional life, across both interpersonal and digital contexts.</p>
+            </div>
+        </article>
+        <section class="recent-posts-section">
+            <h2 class="recent-posts-title" data-i18n="projects">Projects</h2>
+            <p class="project-language-note" data-i18n="projectLanguageNote">Project demos are currently available in English only.</p>
+            <div class="project-links" id="project-links"><!-- JS fills this --></div>
+        </section>
     </main>
     <footer>
-         <div class="footer-container">
-             <p class="footer-title">My Learning Journal</p>
-             <p class="footer-date">Copyright ©2026</p>
+        <div class="footer-container">
+            <p class="footer-title">My Learning Journal</p>
+            <p class="footer-date">Copyright ©2026</p>
         </div>
     </footer>
     <script src="index.js" type="module"></script>
-    </body>
+</body>
 </html>
-
-
-
