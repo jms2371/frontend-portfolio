@@ -17,7 +17,3 @@ A bilingual personal portfolio showcasing my frontend development projects, tech
 ## Technologies
 
 HTML, CSS, JavaScript, Vite and Netlify.
-
-## Background
-
-Originally developed from a Scrimba learning journal project and subsequently adapted and expanded into a personal portfolio.
