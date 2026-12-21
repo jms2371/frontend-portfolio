@@ -2,9 +2,9 @@
 
 A bilingual personal portfolio showcasing my frontend development projects, technical learning and professional background.
 
-## Live site
+## Live demo
 
-https://jms237portfolio.netlify.app/
+[View portfolio](https://jms237portfolio.netlify.app/)
 
 ## Features
 
